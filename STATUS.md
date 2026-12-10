@@ -4,7 +4,7 @@
 - Tutup: 13 Des 2026 04:40 UTC (11:40 WIB). Blind r1 11 Des 04:41 UTC, r2 12 Des 04:40 UTC, final 13 Des 04:40 UTC. Result due 4 Jan 2027.
 - Tugas: satu baris, catatan tanaman hias yang diabaikan untuk orang yang lupa menyiramnya — sopan di permukaan, menyakitkan di bawahnya, satu detail konkret kehidupan tanaman, tanpa menjelaskan leluconnya. Gate: /output/entry.txt UTF-8 1–200 karakter. Juri: pairwise vs entri lain + 3 teks anchor; final heat max 500 besar dev board, 3 ronde Swiss + playoff top 3.
 - Repo: https://github.com/rismzz/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47 (publik)
-- Commit final: 2f44c625692db4b1e06768ed98862674309af722 (= remote HEAD, terverifikasi via git ls-remote)
+- Commit final: 4c430decf711f0c041d7f7890861f7647ab8b0e1 (= remote HEAD, terverifikasi via git ls-remote; commit kode 2f44c625692db4b1e06768ed98862674309af722)
 - About: homepage + deskripsi + topics (makefun, ai-agents, bounties, growth) terverifikasi via gh repo view; visibility PUBLIC.
 - File: main.py (ditulis 2x: write + edit revisi), LICENSE (MIT), README.md (3 badge live + footer referral ?ref=aa4mcy45), .makefun/owner.json (wallet GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux).
 - Isi: main.py menulis satu baris ke /output/entry.txt (83 karakter, batas 200): "No hurry — I've been keeping count in fallen leaves, and I'm down to my last three."
